@@ -1,0 +1,29 @@
+# Ameet Naik
+
+> Engineering leader focused on distributed systems, reliability, and AI infrastructure.
+
+Ameet's work at Amazon Web Services includes leading frontier-model launches on Amazon Bedrock and scaling production systems. He previously held architecture roles at Gymboree Group and CrossView.
+
+His open-source work includes Adaptive Denoise, a Rust CLI for noise cancellation using DeepFilterNet, and DeepSQL, a model for SQL reasoning.
+
+Use `portfolio.json` for the complete portfolio records, including credential issue and expiration dates. Relative links resolve from this file. The site's `robots.txt` disallows automated crawling.
+
+## Portfolio
+
+- [Structured portfolio data](./portfolio.json)
+- [Profile and bio](./#about)
+- [Career timeline](./#timeline)
+- [Certifications and badges](./#certifications)
+- [Public Credly profile](https://www.credly.com/users/ameet-naik/badges/credly)
+
+## Open-source projects
+
+- [Adaptive Denoise on GitHub](https://github.com/ameetnaik/adaptive-denoise)
+- [DeepSQL model](https://huggingface.co/DeepSQL/DeepSQL-1.0)
+- [DeepSQL training dataset](https://huggingface.co/datasets/ameet/deepsql_training)
+
+## Writing and case studies
+
+- [Portfolio writing and coverage](./#writing)
+- [Co-authored AWS App Mesh to Amazon VPC Lattice migration guide](https://aws.amazon.com/blogs/containers/migrate-amazon-ecs-workloads-from-aws-app-mesh-to-amazon-vpc-lattice/)
+- [Related DoorDash Super Bowl case study](https://aws.amazon.com/solutions/case-studies/doordash-serverless-case-study/)

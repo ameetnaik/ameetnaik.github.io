@@ -1,0 +1,226 @@
+{
+  "name": "Ameet Naik",
+  "role": "Engineering leader",
+  "description": "Ameet Naik’s engineering portfolio, covering distributed systems, AI infrastructure, open-source projects, and technical writing.",
+  "portrait": {
+    "src": "assets/portrait.jpg",
+    "alt": "Portrait of Ameet Naik"
+  },
+  "hero": {
+    "headline": "Dive Deep",
+    "tagline": "I lead engineering teams and build reliable systems at scale.",
+    "actionLabel": "Explore portfolio",
+    "reveal": {
+      "heading": [
+        "Mystery: What lives",
+        "below 6,000 m?"
+      ],
+      "body": [
+        "Past six kilometres the floor drops into trenches",
+        "colder than a fridge and darker than any night.",
+        "Snailfish and glass sponges still live there, and",
+        "we have mapped less of it than the Moon."
+      ]
+    }
+  },
+  "labels": {
+    "portfolio": "Portfolio",
+    "introduction": "Portfolio introduction",
+    "skipLink": "Skip to portfolio",
+    "about": "About",
+    "contact": "Contact links",
+    "timeline": "Timeline",
+    "certifications": "Certifications & badges",
+    "projects": "Open-source projects",
+    "projectsNav": "Projects",
+    "writing": "Writing & publications",
+    "writingNav": "Writing",
+    "blogs": "Blog posts",
+    "publications": "Case studies & media",
+    "backToTop": "Back to top",
+    "certificationsNav": "Certifications",
+    "certificationIssued": "Issued",
+    "certificationExpired": "Expired"
+  },
+  "contact": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ameetnaik"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/ameet"
+    }
+  ],
+  "bio": [
+    "I’m an engineering leader with 12+ years building production systems and 10+ years leading teams. I’ve led a commerce platform team of 30+ and mentored four engineers into promotions at AWS.",
+    "My work spans distributed systems, reliability, and AI infrastructure. At AWS, I led the launch of OpenAI frontier models on Amazon Bedrock. I stay hands-on with system design, debugging, and prototyping."
+  ],
+  "timeline": [
+    {
+      "period": "2019–now",
+      "title": "Technical Account Manager / Engineering",
+      "organization": "Amazon Web Services",
+      "description": "Led frontier model launches on Amazon Bedrock and set launch thresholds for latency and throughput. Scaled a customer’s PostgreSQL throughput from 255K to over 1M queries per second and designed a distributed system that handled 8M requests per minute during Super Bowl LVIII."
+    },
+    {
+      "period": "2018–19",
+      "title": "Solutions Architect",
+      "organization": "Gymboree Group",
+      "description": "Led the engineering team supporting three retail sites and owned the ecommerce architecture. Helped launch an international checkout that accepted orders from more than 100 countries."
+    },
+    {
+      "period": "2011–18",
+      "title": "Technical Architect",
+      "organization": "CrossView, Inc.",
+      "description": "Led a team of 30+ on IBM’s first global Commerce as a Service contract. Owned full-stack architecture and the checkout flow and coordinated delivery across three offshore teams."
+    },
+    {
+      "period": "2008–11",
+      "title": "WebSphere Commerce Developer",
+      "organization": "Briteskies, LLC"
+    },
+    {
+      "period": "2006–08",
+      "title": "Java Developer",
+      "organization": "New Pig Corp"
+    },
+    {
+      "period": "2004–06",
+      "title": "Research Assistant",
+      "organization": "Kent State University",
+      "description": "Worked with Dr. Mikhail Nesterenko on a computer science research project funded by DARPA and NSF."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Generative AI Developer - Professional",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2026-10-12",
+      "expiresOn": "2029-10-12",
+      "url": "https://www.credly.com/badges/36204d31-452b-49a4-88c2-658d1b485141/public_url"
+    },
+    {
+      "name": "AWS Certified Machine Learning Engineer – Associate",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2026-04-16",
+      "expiresOn": "2029-10-12",
+      "url": "https://www.credly.com/badges/e71cad01-5d75-4bdd-b047-fbe26472d305/public_url"
+    },
+    {
+      "name": "AWS Certified Solutions Architect – Professional",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2025-10-17",
+      "expiresOn": "2028-10-17",
+      "url": "https://www.credly.com/badges/8966da2f-3ad6-4c39-a19f-9d3ff6ea00b9/public_url"
+    },
+    {
+      "name": "AWS Certified DevOps Engineer – Professional",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2024-11-07",
+      "expiresOn": "2027-11-07",
+      "url": "https://www.credly.com/badges/b213e799-3fb5-41da-acc6-0a48b6d2e677/public_url"
+    },
+    {
+      "name": "AWS Certified Database – Specialty",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2023-11-19",
+      "expiresOn": "2026-11-19",
+      "url": "https://www.credly.com/badges/55ca70af-22ef-4568-a78d-99e35e7af099/public_url"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2022-12-10",
+      "expiresOn": "2029-10-12",
+      "url": "https://www.credly.com/badges/01573f6e-9798-4978-a9fb-424f144e93a7/public_url"
+    },
+    {
+      "name": "AWS Certified Security – Specialty",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2021-07-12",
+      "expiresOn": "2024-07-12",
+      "url": "https://www.credly.com/badges/aa6435e1-7aec-4c2b-a0a9-d42fe335b314/public_url"
+    },
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "issuer": "Amazon Web Services Training and Certification",
+      "issuedOn": "2020-03-06",
+      "expiresOn": "2023-09-25",
+      "url": "https://www.credly.com/badges/abfe4f9c-c681-42d9-9223-c4ab325aafc3/public_url"
+    },
+    {
+      "name": "IBM WebSphere Commerce v8.0.4 - Developer",
+      "issuer": "IBM",
+      "issuedOn": "2018-01-29",
+      "url": "https://www.credly.com/badges/b606b995-3049-42fd-9276-d4799bab257a/public_url"
+    },
+    {
+      "name": "IBM WebSphere Commerce v8.0.4 - Foundations",
+      "issuer": "IBM",
+      "issuedOn": "2018-01-29",
+      "url": "https://www.credly.com/badges/467aeeaa-685a-409e-b44d-54e412449fe9/public_url"
+    },
+    {
+      "name": "IBM WebSphere Commerce v8.x Advanced Developer",
+      "issuer": "IBM",
+      "issuedOn": "2018-01-29",
+      "url": "https://www.credly.com/badges/d9f85eb1-48f6-4f4b-b0f6-b57f103973fa/public_url"
+    },
+    {
+      "name": "IBM Cloud Solutions - Application Infrastructure Sales Mastery v1",
+      "issuer": "IBM Professional Certification",
+      "issuedOn": "2018-01-19",
+      "url": "https://www.credly.com/badges/dd78a7e3-263c-4400-9678-f74bdf0d1f29/public_url"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Adaptive Denoise",
+      "language": "Rust",
+      "description": "A Rust CLI for noise cancellation using DeepFilterNet. Released in Q2 2026.",
+      "url": "https://github.com/ameetnaik/adaptive-denoise"
+    },
+    {
+      "name": "DeepSQL",
+      "description": "A DeepSeek R1 model trained on the SynSQL-2.5M synthetic SQL dataset for chain-of-thought SQL reasoning. Released in Q1 2026.",
+      "url": "https://huggingface.co/DeepSQL/DeepSQL-1.0",
+      "links": [
+        {
+          "label": "Training dataset",
+          "url": "https://huggingface.co/datasets/ameet/deepsql_training"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "name": "Migrate Amazon ECS workloads from AWS App Mesh to Amazon VPC Lattice",
+      "detail": "AWS Containers Blog · Co-authored migration guide",
+      "year": "2025",
+      "url": "https://aws.amazon.com/blogs/containers/migrate-amazon-ecs-workloads-from-aws-app-mesh-to-amazon-vpc-lattice/"
+    },
+    {
+      "name": "Connecting VPCs securely and at scale to 3rd party public services in on-premises networks",
+      "detail": "AWS Networking & Content Delivery Blog · Related coverage",
+      "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/connecting-vpcs-securely-and-at-scale-to-3rd-party-public-services-in-on-premises-networks/"
+    },
+    {
+      "name": "How DoorDash Secures Data Transfer Between Cloud and On-Premise Data Centers",
+      "detail": "DoorDash Engineering · Project coverage",
+      "url": "https://careersatdoordash.com/blog/how-doordash-secures-data-transfer-between-cloud-and-on-premise-data-centers/"
+    }
+  ],
+  "publications": [
+    {
+      "name": "DoorDash Super Bowl 2024 Case Study",
+      "detail": "AWS Case Studies",
+      "url": "https://aws.amazon.com/solutions/case-studies/doordash-serverless-case-study/"
+    },
+    {
+      "name": "DoorDash Super Bowl 2024 Advertisement",
+      "detail": "DoorDash · YouTube",
+      "url": "https://www.youtube.com/watch?v=DTLM5o-9hYg"
+    }
+  ]
+}
